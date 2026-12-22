@@ -1,0 +1,1887 @@
+{
+  "movie": "master.mp4",
+  "sha256": "3a60c06c640c9ccc6116a9d99aeddf1975942f7d991592d675767ee383ace3bf",
+  "fps": 24,
+  "panels": [
+    {
+      "file": "shots-001.png",
+      "shots": [
+        "east",
+        "name",
+        "pines",
+        "plaza"
+      ],
+      "frames": [
+        [
+          0,
+          71,
+          143
+        ],
+        [
+          144,
+          215,
+          287
+        ],
+        [
+          288,
+          359,
+          431
+        ],
+        [
+          432,
+          503,
+          575
+        ]
+      ]
+    },
+    {
+      "file": "shots-005.png",
+      "shots": [
+        "service",
+        "wings",
+        "gblock",
+        "xinyuan"
+      ],
+      "frames": [
+        [
+          576,
+          647,
+          719
+        ],
+        [
+          720,
+          791,
+          863
+        ],
+        [
+          864,
+          935,
+          1007
+        ],
+        [
+          1008,
+          1079,
+          1151
+        ]
+      ]
+    },
+    {
+      "file": "shots-009.png",
+      "shots": [
+        "court",
+        "engineering",
+        "zhucanteen",
+        "zhuyuan"
+      ],
+      "frames": [
+        [
+          1152,
+          1223,
+          1295
+        ],
+        [
+          1296,
+          1367,
+          1439
+        ],
+        [
+          1440,
+          1511,
+          1583
+        ],
+        [
+          1584,
+          1655,
+          1727
+        ]
+      ]
+    },
+    {
+      "file": "shots-013.png",
+      "shots": [
+        "clinic",
+        "residential",
+        "avenue",
+        "arrival"
+      ],
+      "frames": [
+        [
+          1728,
+          1799,
+          1871
+        ],
+        [
+          1872,
+          1943,
+          2015
+        ],
+        [
+          2016,
+          2087,
+          2159
+        ],
+        [
+          2160,
+          2231,
+          2303
+        ]
+      ]
+    },
+    {
+      "file": "shots-017.png",
+      "shots": [
+        "north",
+        "market",
+        "street",
+        "lawn"
+      ],
+      "frames": [
+        [
+          2304,
+          2375,
+          2447
+        ],
+        [
+          2448,
+          2519,
+          2591
+        ],
+        [
+          2592,
+          2663,
+          2735
+        ],
+        [
+          2736,
+          2807,
+          2879
+        ]
+      ]
+    },
+    {
+      "file": "shots-021.png",
+      "shots": [
+        "mast",
+        "steps",
+        "clock",
+        "bridge"
+      ],
+      "frames": [
+        [
+          2880,
+          2951,
+          3023
+        ],
+        [
+          3024,
+          3095,
+          3167
+        ],
+        [
+          3168,
+          3239,
+          3311
+        ],
+        [
+          3312,
+          3383,
+          3455
+        ]
+      ]
+    },
+    {
+      "file": "shots-025.png",
+      "shots": [
+        "reading",
+        "drum",
+        "doors",
+        "study"
+      ],
+      "frames": [
+        [
+          3456,
+          3527,
+          3599
+        ],
+        [
+          3600,
+          3671,
+          3743
+        ],
+        [
+          3744,
+          3815,
+          3887
+        ],
+        [
+          3888,
+          3959,
+          4031
+        ]
+      ]
+    },
+    {
+      "file": "shots-029.png",
+      "shots": [
+        "terrace",
+        "model",
+        "cables",
+        "scale"
+      ],
+      "frames": [
+        [
+          4032,
+          4103,
+          4175
+        ],
+        [
+          4176,
+          4247,
+          4319
+        ],
+        [
+          4320,
+          4391,
+          4463
+        ],
+        [
+          4464,
+          4535,
+          4607
+        ]
+      ]
+    },
+    {
+      "file": "shots-033.png",
+      "shots": [
+        "lilac",
+        "food",
+        "dorms",
+        "south"
+      ],
+      "frames": [
+        [
+          4608,
+          4679,
+          4751
+        ],
+        [
+          4752,
+          4823,
+          4895
+        ],
+        [
+          4896,
+          4967,
+          5039
+        ],
+        [
+          5040,
+          5111,
+          5183
+        ]
+      ]
+    },
+    {
+      "file": "shots-037.png",
+      "shots": [
+        "track",
+        "centre",
+        "bank",
+        "westroad"
+      ],
+      "frames": [
+        [
+          5184,
+          5255,
+          5327
+        ],
+        [
+          5328,
+          5399,
+          5471
+        ],
+        [
+          5472,
+          5543,
+          5615
+        ],
+        [
+          5616,
+          5687,
+          5759
+        ]
+      ]
+    },
+    {
+      "file": "shots-041.png",
+      "shots": [
+        "west",
+        "colonnade",
+        "swim",
+        "water"
+      ],
+      "frames": [
+        [
+          5760,
+          5831,
+          5903
+        ],
+        [
+          5904,
+          5975,
+          6047
+        ],
+        [
+          6048,
+          6119,
+          6191
+        ],
+        [
+          6192,
+          6263,
+          6335
+        ]
+      ]
+    },
+    {
+      "file": "shots-045.png",
+      "shots": [
+        "northtrack",
+        "field",
+        "haitang",
+        "dining"
+      ],
+      "frames": [
+        [
+          6336,
+          6407,
+          6479
+        ],
+        [
+          6480,
+          6551,
+          6623
+        ],
+        [
+          6624,
+          6695,
+          6767
+        ],
+        [
+          6768,
+          6839,
+          6911
+        ]
+      ]
+    },
+    {
+      "file": "shots-049.png",
+      "shots": [
+        "gardens",
+        "ablock",
+        "bblock",
+        "lake"
+      ],
+      "frames": [
+        [
+          6912,
+          6983,
+          7055
+        ],
+        [
+          7056,
+          7127,
+          7199
+        ],
+        [
+          7200,
+          7271,
+          7343
+        ],
+        [
+          7344,
+          7415,
+          7487
+        ]
+      ]
+    },
+    {
+      "file": "shots-053.png",
+      "shots": [
+        "shore",
+        "pan",
+        "axis",
+        "cf"
+      ],
+      "frames": [
+        [
+          7488,
+          7559,
+          7631
+        ],
+        [
+          7632,
+          7703,
+          7775
+        ],
+        [
+          7776,
+          7847,
+          7919
+        ],
+        [
+          7920,
+          7991,
+          8063
+        ]
+      ]
+    },
+    {
+      "file": "shots-057.png",
+      "shots": [
+        "eblock",
+        "research",
+        "sculpture",
+        "atrium"
+      ],
+      "frames": [
+        [
+          8064,
+          8135,
+          8207
+        ],
+        [
+          8208,
+          8279,
+          8351
+        ],
+        [
+          8352,
+          8423,
+          8495
+        ],
+        [
+          8496,
+          8567,
+          8639
+        ]
+      ]
+    },
+    {
+      "file": "shots-061.png",
+      "shots": [
+        "return",
+        "gym",
+        "annex",
+        "copper"
+      ],
+      "frames": [
+        [
+          8640,
+          8711,
+          8783
+        ],
+        [
+          8784,
+          8855,
+          8927
+        ],
+        [
+          8928,
+          8999,
+          9071
+        ],
+        [
+          9072,
+          9143,
+          9215
+        ]
+      ]
+    },
+    {
+      "file": "shots-065.png",
+      "shots": [
+        "entry",
+        "sunset"
+      ],
+      "frames": [
+        [
+          9216,
+          9287,
+          9359
+        ],
+        [
+          9360,
+          9431,
+          9503
+        ]
+      ]
+    },
+    {
+      "file": "cut-000144-east-name.png",
+      "shots": [
+        "east",
+        "name"
+      ],
+      "frame": 144,
+      "seconds": 6.0,
+      "frames": [
+        [
+          131,
+          137,
+          143
+        ],
+        [
+          144,
+          150,
+          156
+        ]
+      ]
+    },
+    {
+      "file": "cut-000288-name-pines.png",
+      "shots": [
+        "name",
+        "pines"
+      ],
+      "frame": 288,
+      "seconds": 12.0,
+      "frames": [
+        [
+          275,
+          281,
+          287
+        ],
+        [
+          288,
+          294,
+          300
+        ]
+      ]
+    },
+    {
+      "file": "cut-000432-pines-plaza.png",
+      "shots": [
+        "pines",
+        "plaza"
+      ],
+      "frame": 432,
+      "seconds": 18.0,
+      "frames": [
+        [
+          419,
+          425,
+          431
+        ],
+        [
+          432,
+          438,
+          444
+        ]
+      ]
+    },
+    {
+      "file": "cut-000576-plaza-service.png",
+      "shots": [
+        "plaza",
+        "service"
+      ],
+      "frame": 576,
+      "seconds": 24.0,
+      "frames": [
+        [
+          563,
+          569,
+          575
+        ],
+        [
+          576,
+          582,
+          588
+        ]
+      ]
+    },
+    {
+      "file": "cut-000720-service-wings.png",
+      "shots": [
+        "service",
+        "wings"
+      ],
+      "frame": 720,
+      "seconds": 30.0,
+      "frames": [
+        [
+          707,
+          713,
+          719
+        ],
+        [
+          720,
+          726,
+          732
+        ]
+      ]
+    },
+    {
+      "file": "cut-000864-wings-gblock.png",
+      "shots": [
+        "wings",
+        "gblock"
+      ],
+      "frame": 864,
+      "seconds": 36.0,
+      "frames": [
+        [
+          851,
+          857,
+          863
+        ],
+        [
+          864,
+          870,
+          876
+        ]
+      ]
+    },
+    {
+      "file": "cut-001008-gblock-xinyuan.png",
+      "shots": [
+        "gblock",
+        "xinyuan"
+      ],
+      "frame": 1008,
+      "seconds": 42.0,
+      "frames": [
+        [
+          995,
+          1001,
+          1007
+        ],
+        [
+          1008,
+          1014,
+          1020
+        ]
+      ]
+    },
+    {
+      "file": "cut-001152-xinyuan-court.png",
+      "shots": [
+        "xinyuan",
+        "court"
+      ],
+      "frame": 1152,
+      "seconds": 48.0,
+      "frames": [
+        [
+          1139,
+          1145,
+          1151
+        ],
+        [
+          1152,
+          1158,
+          1164
+        ]
+      ]
+    },
+    {
+      "file": "cut-001296-court-engineering.png",
+      "shots": [
+        "court",
+        "engineering"
+      ],
+      "frame": 1296,
+      "seconds": 54.0,
+      "frames": [
+        [
+          1283,
+          1289,
+          1295
+        ],
+        [
+          1296,
+          1302,
+          1308
+        ]
+      ]
+    },
+    {
+      "file": "cut-001440-engineering-zhucanteen.png",
+      "shots": [
+        "engineering",
+        "zhucanteen"
+      ],
+      "frame": 1440,
+      "seconds": 60.0,
+      "frames": [
+        [
+          1427,
+          1433,
+          1439
+        ],
+        [
+          1440,
+          1446,
+          1452
+        ]
+      ]
+    },
+    {
+      "file": "cut-001584-zhucanteen-zhuyuan.png",
+      "shots": [
+        "zhucanteen",
+        "zhuyuan"
+      ],
+      "frame": 1584,
+      "seconds": 66.0,
+      "frames": [
+        [
+          1571,
+          1577,
+          1583
+        ],
+        [
+          1584,
+          1590,
+          1596
+        ]
+      ]
+    },
+    {
+      "file": "cut-001728-zhuyuan-clinic.png",
+      "shots": [
+        "zhuyuan",
+        "clinic"
+      ],
+      "frame": 1728,
+      "seconds": 72.0,
+      "frames": [
+        [
+          1715,
+          1721,
+          1727
+        ],
+        [
+          1728,
+          1734,
+          1740
+        ]
+      ]
+    },
+    {
+      "file": "cut-001872-clinic-residential.png",
+      "shots": [
+        "clinic",
+        "residential"
+      ],
+      "frame": 1872,
+      "seconds": 78.0,
+      "frames": [
+        [
+          1859,
+          1865,
+          1871
+        ],
+        [
+          1872,
+          1878,
+          1884
+        ]
+      ]
+    },
+    {
+      "file": "cut-002016-residential-avenue.png",
+      "shots": [
+        "residential",
+        "avenue"
+      ],
+      "frame": 2016,
+      "seconds": 84.0,
+      "frames": [
+        [
+          2003,
+          2009,
+          2015
+        ],
+        [
+          2016,
+          2022,
+          2028
+        ]
+      ]
+    },
+    {
+      "file": "cut-002160-avenue-arrival.png",
+      "shots": [
+        "avenue",
+        "arrival"
+      ],
+      "frame": 2160,
+      "seconds": 90.0,
+      "frames": [
+        [
+          2147,
+          2153,
+          2159
+        ],
+        [
+          2160,
+          2166,
+          2172
+        ]
+      ]
+    },
+    {
+      "file": "cut-002304-arrival-north.png",
+      "shots": [
+        "arrival",
+        "north"
+      ],
+      "frame": 2304,
+      "seconds": 96.0,
+      "frames": [
+        [
+          2291,
+          2297,
+          2303
+        ],
+        [
+          2304,
+          2310,
+          2316
+        ]
+      ]
+    },
+    {
+      "file": "cut-002448-north-market.png",
+      "shots": [
+        "north",
+        "market"
+      ],
+      "frame": 2448,
+      "seconds": 102.0,
+      "frames": [
+        [
+          2435,
+          2441,
+          2447
+        ],
+        [
+          2448,
+          2454,
+          2460
+        ]
+      ]
+    },
+    {
+      "file": "cut-002592-market-street.png",
+      "shots": [
+        "market",
+        "street"
+      ],
+      "frame": 2592,
+      "seconds": 108.0,
+      "frames": [
+        [
+          2579,
+          2585,
+          2591
+        ],
+        [
+          2592,
+          2598,
+          2604
+        ]
+      ]
+    },
+    {
+      "file": "cut-002736-street-lawn.png",
+      "shots": [
+        "street",
+        "lawn"
+      ],
+      "frame": 2736,
+      "seconds": 114.0,
+      "frames": [
+        [
+          2723,
+          2729,
+          2735
+        ],
+        [
+          2736,
+          2742,
+          2748
+        ]
+      ]
+    },
+    {
+      "file": "cut-002880-lawn-mast.png",
+      "shots": [
+        "lawn",
+        "mast"
+      ],
+      "frame": 2880,
+      "seconds": 120.0,
+      "frames": [
+        [
+          2867,
+          2873,
+          2879
+        ],
+        [
+          2880,
+          2886,
+          2892
+        ]
+      ]
+    },
+    {
+      "file": "cut-003024-mast-steps.png",
+      "shots": [
+        "mast",
+        "steps"
+      ],
+      "frame": 3024,
+      "seconds": 126.0,
+      "frames": [
+        [
+          3011,
+          3017,
+          3023
+        ],
+        [
+          3024,
+          3030,
+          3036
+        ]
+      ]
+    },
+    {
+      "file": "cut-003168-steps-clock.png",
+      "shots": [
+        "steps",
+        "clock"
+      ],
+      "frame": 3168,
+      "seconds": 132.0,
+      "frames": [
+        [
+          3155,
+          3161,
+          3167
+        ],
+        [
+          3168,
+          3174,
+          3180
+        ]
+      ]
+    },
+    {
+      "file": "cut-003312-clock-bridge.png",
+      "shots": [
+        "clock",
+        "bridge"
+      ],
+      "frame": 3312,
+      "seconds": 138.0,
+      "frames": [
+        [
+          3299,
+          3305,
+          3311
+        ],
+        [
+          3312,
+          3318,
+          3324
+        ]
+      ]
+    },
+    {
+      "file": "cut-003456-bridge-reading.png",
+      "shots": [
+        "bridge",
+        "reading"
+      ],
+      "frame": 3456,
+      "seconds": 144.0,
+      "frames": [
+        [
+          3443,
+          3449,
+          3455
+        ],
+        [
+          3456,
+          3462,
+          3468
+        ]
+      ]
+    },
+    {
+      "file": "cut-003600-reading-drum.png",
+      "shots": [
+        "reading",
+        "drum"
+      ],
+      "frame": 3600,
+      "seconds": 150.0,
+      "frames": [
+        [
+          3587,
+          3593,
+          3599
+        ],
+        [
+          3600,
+          3606,
+          3612
+        ]
+      ]
+    },
+    {
+      "file": "cut-003744-drum-doors.png",
+      "shots": [
+        "drum",
+        "doors"
+      ],
+      "frame": 3744,
+      "seconds": 156.0,
+      "frames": [
+        [
+          3731,
+          3737,
+          3743
+        ],
+        [
+          3744,
+          3750,
+          3756
+        ]
+      ]
+    },
+    {
+      "file": "cut-003888-doors-study.png",
+      "shots": [
+        "doors",
+        "study"
+      ],
+      "frame": 3888,
+      "seconds": 162.0,
+      "frames": [
+        [
+          3875,
+          3881,
+          3887
+        ],
+        [
+          3888,
+          3894,
+          3900
+        ]
+      ]
+    },
+    {
+      "file": "cut-004032-study-terrace.png",
+      "shots": [
+        "study",
+        "terrace"
+      ],
+      "frame": 4032,
+      "seconds": 168.0,
+      "frames": [
+        [
+          4019,
+          4025,
+          4031
+        ],
+        [
+          4032,
+          4038,
+          4044
+        ]
+      ]
+    },
+    {
+      "file": "cut-004176-terrace-model.png",
+      "shots": [
+        "terrace",
+        "model"
+      ],
+      "frame": 4176,
+      "seconds": 174.0,
+      "frames": [
+        [
+          4163,
+          4169,
+          4175
+        ],
+        [
+          4176,
+          4182,
+          4188
+        ]
+      ]
+    },
+    {
+      "file": "cut-004320-model-cables.png",
+      "shots": [
+        "model",
+        "cables"
+      ],
+      "frame": 4320,
+      "seconds": 180.0,
+      "frames": [
+        [
+          4307,
+          4313,
+          4319
+        ],
+        [
+          4320,
+          4326,
+          4332
+        ]
+      ]
+    },
+    {
+      "file": "cut-004464-cables-scale.png",
+      "shots": [
+        "cables",
+        "scale"
+      ],
+      "frame": 4464,
+      "seconds": 186.0,
+      "frames": [
+        [
+          4451,
+          4457,
+          4463
+        ],
+        [
+          4464,
+          4470,
+          4476
+        ]
+      ]
+    },
+    {
+      "file": "cut-004608-scale-lilac.png",
+      "shots": [
+        "scale",
+        "lilac"
+      ],
+      "frame": 4608,
+      "seconds": 192.0,
+      "frames": [
+        [
+          4595,
+          4601,
+          4607
+        ],
+        [
+          4608,
+          4614,
+          4620
+        ]
+      ]
+    },
+    {
+      "file": "cut-004752-lilac-food.png",
+      "shots": [
+        "lilac",
+        "food"
+      ],
+      "frame": 4752,
+      "seconds": 198.0,
+      "frames": [
+        [
+          4739,
+          4745,
+          4751
+        ],
+        [
+          4752,
+          4758,
+          4764
+        ]
+      ]
+    },
+    {
+      "file": "cut-004896-food-dorms.png",
+      "shots": [
+        "food",
+        "dorms"
+      ],
+      "frame": 4896,
+      "seconds": 204.0,
+      "frames": [
+        [
+          4883,
+          4889,
+          4895
+        ],
+        [
+          4896,
+          4902,
+          4908
+        ]
+      ]
+    },
+    {
+      "file": "cut-005040-dorms-south.png",
+      "shots": [
+        "dorms",
+        "south"
+      ],
+      "frame": 5040,
+      "seconds": 210.0,
+      "frames": [
+        [
+          5027,
+          5033,
+          5039
+        ],
+        [
+          5040,
+          5046,
+          5052
+        ]
+      ]
+    },
+    {
+      "file": "cut-005184-south-track.png",
+      "shots": [
+        "south",
+        "track"
+      ],
+      "frame": 5184,
+      "seconds": 216.0,
+      "frames": [
+        [
+          5171,
+          5177,
+          5183
+        ],
+        [
+          5184,
+          5190,
+          5196
+        ]
+      ]
+    },
+    {
+      "file": "cut-005328-track-centre.png",
+      "shots": [
+        "track",
+        "centre"
+      ],
+      "frame": 5328,
+      "seconds": 222.0,
+      "frames": [
+        [
+          5315,
+          5321,
+          5327
+        ],
+        [
+          5328,
+          5334,
+          5340
+        ]
+      ]
+    },
+    {
+      "file": "cut-005472-centre-bank.png",
+      "shots": [
+        "centre",
+        "bank"
+      ],
+      "frame": 5472,
+      "seconds": 228.0,
+      "frames": [
+        [
+          5459,
+          5465,
+          5471
+        ],
+        [
+          5472,
+          5478,
+          5484
+        ]
+      ]
+    },
+    {
+      "file": "cut-005616-bank-westroad.png",
+      "shots": [
+        "bank",
+        "westroad"
+      ],
+      "frame": 5616,
+      "seconds": 234.0,
+      "frames": [
+        [
+          5603,
+          5609,
+          5615
+        ],
+        [
+          5616,
+          5622,
+          5628
+        ]
+      ]
+    },
+    {
+      "file": "cut-005760-westroad-west.png",
+      "shots": [
+        "westroad",
+        "west"
+      ],
+      "frame": 5760,
+      "seconds": 240.0,
+      "frames": [
+        [
+          5747,
+          5753,
+          5759
+        ],
+        [
+          5760,
+          5766,
+          5772
+        ]
+      ]
+    },
+    {
+      "file": "cut-005904-west-colonnade.png",
+      "shots": [
+        "west",
+        "colonnade"
+      ],
+      "frame": 5904,
+      "seconds": 246.0,
+      "frames": [
+        [
+          5891,
+          5897,
+          5903
+        ],
+        [
+          5904,
+          5910,
+          5916
+        ]
+      ]
+    },
+    {
+      "file": "cut-006048-colonnade-swim.png",
+      "shots": [
+        "colonnade",
+        "swim"
+      ],
+      "frame": 6048,
+      "seconds": 252.0,
+      "frames": [
+        [
+          6035,
+          6041,
+          6047
+        ],
+        [
+          6048,
+          6054,
+          6060
+        ]
+      ]
+    },
+    {
+      "file": "cut-006192-swim-water.png",
+      "shots": [
+        "swim",
+        "water"
+      ],
+      "frame": 6192,
+      "seconds": 258.0,
+      "frames": [
+        [
+          6179,
+          6185,
+          6191
+        ],
+        [
+          6192,
+          6198,
+          6204
+        ]
+      ]
+    },
+    {
+      "file": "cut-006336-water-northtrack.png",
+      "shots": [
+        "water",
+        "northtrack"
+      ],
+      "frame": 6336,
+      "seconds": 264.0,
+      "frames": [
+        [
+          6323,
+          6329,
+          6335
+        ],
+        [
+          6336,
+          6342,
+          6348
+        ]
+      ]
+    },
+    {
+      "file": "cut-006480-northtrack-field.png",
+      "shots": [
+        "northtrack",
+        "field"
+      ],
+      "frame": 6480,
+      "seconds": 270.0,
+      "frames": [
+        [
+          6467,
+          6473,
+          6479
+        ],
+        [
+          6480,
+          6486,
+          6492
+        ]
+      ]
+    },
+    {
+      "file": "cut-006624-field-haitang.png",
+      "shots": [
+        "field",
+        "haitang"
+      ],
+      "frame": 6624,
+      "seconds": 276.0,
+      "frames": [
+        [
+          6611,
+          6617,
+          6623
+        ],
+        [
+          6624,
+          6630,
+          6636
+        ]
+      ]
+    },
+    {
+      "file": "cut-006768-haitang-dining.png",
+      "shots": [
+        "haitang",
+        "dining"
+      ],
+      "frame": 6768,
+      "seconds": 282.0,
+      "frames": [
+        [
+          6755,
+          6761,
+          6767
+        ],
+        [
+          6768,
+          6774,
+          6780
+        ]
+      ]
+    },
+    {
+      "file": "cut-006912-dining-gardens.png",
+      "shots": [
+        "dining",
+        "gardens"
+      ],
+      "frame": 6912,
+      "seconds": 288.0,
+      "frames": [
+        [
+          6899,
+          6905,
+          6911
+        ],
+        [
+          6912,
+          6918,
+          6924
+        ]
+      ]
+    },
+    {
+      "file": "cut-007056-gardens-ablock.png",
+      "shots": [
+        "gardens",
+        "ablock"
+      ],
+      "frame": 7056,
+      "seconds": 294.0,
+      "frames": [
+        [
+          7043,
+          7049,
+          7055
+        ],
+        [
+          7056,
+          7062,
+          7068
+        ]
+      ]
+    },
+    {
+      "file": "cut-007200-ablock-bblock.png",
+      "shots": [
+        "ablock",
+        "bblock"
+      ],
+      "frame": 7200,
+      "seconds": 300.0,
+      "frames": [
+        [
+          7187,
+          7193,
+          7199
+        ],
+        [
+          7200,
+          7206,
+          7212
+        ]
+      ]
+    },
+    {
+      "file": "cut-007344-bblock-lake.png",
+      "shots": [
+        "bblock",
+        "lake"
+      ],
+      "frame": 7344,
+      "seconds": 306.0,
+      "frames": [
+        [
+          7331,
+          7337,
+          7343
+        ],
+        [
+          7344,
+          7350,
+          7356
+        ]
+      ]
+    },
+    {
+      "file": "cut-007488-lake-shore.png",
+      "shots": [
+        "lake",
+        "shore"
+      ],
+      "frame": 7488,
+      "seconds": 312.0,
+      "frames": [
+        [
+          7475,
+          7481,
+          7487
+        ],
+        [
+          7488,
+          7494,
+          7500
+        ]
+      ]
+    },
+    {
+      "file": "cut-007632-shore-pan.png",
+      "shots": [
+        "shore",
+        "pan"
+      ],
+      "frame": 7632,
+      "seconds": 318.0,
+      "frames": [
+        [
+          7619,
+          7625,
+          7631
+        ],
+        [
+          7632,
+          7638,
+          7644
+        ]
+      ]
+    },
+    {
+      "file": "cut-007776-pan-axis.png",
+      "shots": [
+        "pan",
+        "axis"
+      ],
+      "frame": 7776,
+      "seconds": 324.0,
+      "frames": [
+        [
+          7763,
+          7769,
+          7775
+        ],
+        [
+          7776,
+          7782,
+          7788
+        ]
+      ]
+    },
+    {
+      "file": "cut-007920-axis-cf.png",
+      "shots": [
+        "axis",
+        "cf"
+      ],
+      "frame": 7920,
+      "seconds": 330.0,
+      "frames": [
+        [
+          7907,
+          7913,
+          7919
+        ],
+        [
+          7920,
+          7926,
+          7932
+        ]
+      ]
+    },
+    {
+      "file": "cut-008064-cf-eblock.png",
+      "shots": [
+        "cf",
+        "eblock"
+      ],
+      "frame": 8064,
+      "seconds": 336.0,
+      "frames": [
+        [
+          8051,
+          8057,
+          8063
+        ],
+        [
+          8064,
+          8070,
+          8076
+        ]
+      ]
+    },
+    {
+      "file": "cut-008208-eblock-research.png",
+      "shots": [
+        "eblock",
+        "research"
+      ],
+      "frame": 8208,
+      "seconds": 342.0,
+      "frames": [
+        [
+          8195,
+          8201,
+          8207
+        ],
+        [
+          8208,
+          8214,
+          8220
+        ]
+      ]
+    },
+    {
+      "file": "cut-008352-research-sculpture.png",
+      "shots": [
+        "research",
+        "sculpture"
+      ],
+      "frame": 8352,
+      "seconds": 348.0,
+      "frames": [
+        [
+          8339,
+          8345,
+          8351
+        ],
+        [
+          8352,
+          8358,
+          8364
+        ]
+      ]
+    },
+    {
+      "file": "cut-008496-sculpture-atrium.png",
+      "shots": [
+        "sculpture",
+        "atrium"
+      ],
+      "frame": 8496,
+      "seconds": 354.0,
+      "frames": [
+        [
+          8483,
+          8489,
+          8495
+        ],
+        [
+          8496,
+          8502,
+          8508
+        ]
+      ]
+    },
+    {
+      "file": "cut-008640-atrium-return.png",
+      "shots": [
+        "atrium",
+        "return"
+      ],
+      "frame": 8640,
+      "seconds": 360.0,
+      "frames": [
+        [
+          8627,
+          8633,
+          8639
+        ],
+        [
+          8640,
+          8646,
+          8652
+        ]
+      ]
+    },
+    {
+      "file": "cut-008784-return-gym.png",
+      "shots": [
+        "return",
+        "gym"
+      ],
+      "frame": 8784,
+      "seconds": 366.0,
+      "frames": [
+        [
+          8771,
+          8777,
+          8783
+        ],
+        [
+          8784,
+          8790,
+          8796
+        ]
+      ]
+    },
+    {
+      "file": "cut-008928-gym-annex.png",
+      "shots": [
+        "gym",
+        "annex"
+      ],
+      "frame": 8928,
+      "seconds": 372.0,
+      "frames": [
+        [
+          8915,
+          8921,
+          8927
+        ],
+        [
+          8928,
+          8934,
+          8940
+        ]
+      ]
+    },
+    {
+      "file": "cut-009072-annex-copper.png",
+      "shots": [
+        "annex",
+        "copper"
+      ],
+      "frame": 9072,
+      "seconds": 378.0,
+      "frames": [
+        [
+          9059,
+          9065,
+          9071
+        ],
+        [
+          9072,
+          9078,
+          9084
+        ]
+      ]
+    },
+    {
+      "file": "cut-009216-copper-entry.png",
+      "shots": [
+        "copper",
+        "entry"
+      ],
+      "frame": 9216,
+      "seconds": 384.0,
+      "frames": [
+        [
+          9203,
+          9209,
+          9215
+        ],
+        [
+          9216,
+          9222,
+          9228
+        ]
+      ]
+    },
+    {
+      "file": "cut-009360-entry-sunset.png",
+      "shots": [
+        "entry",
+        "sunset"
+      ],
+      "frame": 9360,
+      "seconds": 390.0,
+      "frames": [
+        [
+          9347,
+          9353,
+          9359
+        ],
+        [
+          9360,
+          9366,
+          9372
+        ]
+      ]
+    }
+  ]
+}

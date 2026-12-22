@@ -1,0 +1,87 @@
+{
+  "title": "长安光影  |  西安电子科技大学南校区",
+  "fps": 24,
+  "width": 1920,
+  "height": 816,
+  "samples": 8,
+  "shots": [
+    {
+      "id": "chime",
+      "title": "初晴 · 钟楼",
+      "blend": "长安光影.blend",
+      "first": 1,
+      "frames": 72
+    },
+    {
+      "id": "axis",
+      "title": "礼仪广场",
+      "blend": "长安光影.blend",
+      "first": 73,
+      "frames": 90
+    },
+    {
+      "id": "avenue",
+      "title": "银杏树下",
+      "blend": "长安光影.blend",
+      "first": 163,
+      "frames": 54
+    },
+    {
+      "id": "crossing",
+      "title": "图书馆 · 鸟瞰",
+      "blend": "长安光影.blend",
+      "first": 217,
+      "frames": 72
+    },
+    {
+      "id": "stacks",
+      "title": "图书馆 · 阅览区",
+      "blend": "长安光影.blend",
+      "first": 289,
+      "frames": 72
+    },
+    {
+      "id": "letters",
+      "title": "图书馆 · 馆名",
+      "blend": "长安光影.blend",
+      "first": 361,
+      "frames": 54
+    },
+    {
+      "id": "rotunda",
+      "title": "图书馆 · 圆厅",
+      "blend": "长安光影.blend",
+      "first": 415,
+      "frames": 90
+    },
+    {
+      "id": "copper",
+      "title": "远望谷 · 金属幕墙",
+      "blend": "长安光影.blend",
+      "first": 505,
+      "frames": 54
+    },
+    {
+      "id": "bowl",
+      "title": "远望谷 · 主馆与训练馆",
+      "blend": "长安光影.blend",
+      "first": 559,
+      "frames": 90
+    },
+    {
+      "id": "oculus",
+      "title": "远望谷 · 天窗",
+      "blend": "长安光影.blend",
+      "first": 649,
+      "frames": 54
+    },
+    {
+      "id": "returning",
+      "title": "长安 · 暮光",
+      "blend": "长安光影.blend",
+      "first": 703,
+      "frames": 90
+    }
+  ],
+  "music": "光阴.wav"
+}

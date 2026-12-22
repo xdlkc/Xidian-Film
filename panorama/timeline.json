@@ -1,0 +1,472 @@
+{
+  "title": "长安光影  |  西安电子科技大学南校区 · 全景漫游",
+  "fps": 24,
+  "width": 1920,
+  "height": 816,
+  "samples": 6,
+  "shots": [
+    {
+      "id": "east",
+      "title": "东门外街",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 1,
+      "frames": 144
+    },
+    {
+      "id": "name",
+      "title": "校名石",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 145,
+      "frames": 144
+    },
+    {
+      "id": "pines",
+      "title": "松影与入口",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 289,
+      "frames": 144
+    },
+    {
+      "id": "plaza",
+      "title": "东门广场",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 433,
+      "frames": 144
+    },
+    {
+      "id": "service",
+      "title": "题词石",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 577,
+      "frames": 144
+    },
+    {
+      "id": "wings",
+      "title": "行政楼与东侧门廊",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 721,
+      "frames": 144
+    },
+    {
+      "id": "gblock",
+      "title": "G楼",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 865,
+      "frames": 144
+    },
+    {
+      "id": "xinyuan",
+      "title": "信远楼",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 1009,
+      "frames": 144
+    },
+    {
+      "id": "court",
+      "title": "内院与连廊",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 1153,
+      "frames": 144
+    },
+    {
+      "id": "engineering",
+      "title": "工程训练中心",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 1297,
+      "frames": 144
+    },
+    {
+      "id": "zhucanteen",
+      "title": "竹园餐厅",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 1441,
+      "frames": 144
+    },
+    {
+      "id": "zhuyuan",
+      "title": "竹园公寓",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 1585,
+      "frames": 144
+    },
+    {
+      "id": "clinic",
+      "title": "校医院",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 1729,
+      "frames": 144
+    },
+    {
+      "id": "residential",
+      "title": "生活区天际线",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 1873,
+      "frames": 144
+    },
+    {
+      "id": "avenue",
+      "title": "北侧林荫路",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 2017,
+      "frames": 144
+    },
+    {
+      "id": "arrival",
+      "title": "北门外",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 2161,
+      "frames": 144
+    },
+    {
+      "id": "north",
+      "title": "北门",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 2305,
+      "frames": 144
+    },
+    {
+      "id": "market",
+      "title": "综合楼与商业街",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 2449,
+      "frames": 144
+    },
+    {
+      "id": "street",
+      "title": "校园步道",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 2593,
+      "frames": 144
+    },
+    {
+      "id": "lawn",
+      "title": "礼仪广场",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 2737,
+      "frames": 144
+    },
+    {
+      "id": "mast",
+      "title": "升旗台",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 2881,
+      "frames": 144
+    },
+    {
+      "id": "steps",
+      "title": "半圆台阶",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 3025,
+      "frames": 144
+    },
+    {
+      "id": "clock",
+      "title": "钟塔",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 3169,
+      "frames": 144
+    },
+    {
+      "id": "bridge",
+      "title": "巨构连桥",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 3313,
+      "frames": 144
+    },
+    {
+      "id": "reading",
+      "title": "图书馆东翼",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 3457,
+      "frames": 144
+    },
+    {
+      "id": "drum",
+      "title": "玻璃圆厅",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 3601,
+      "frames": 144
+    },
+    {
+      "id": "doors",
+      "title": "图书馆入口",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 3745,
+      "frames": 144
+    },
+    {
+      "id": "study",
+      "title": "南侧阅览区",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 3889,
+      "frames": 144
+    },
+    {
+      "id": "terrace",
+      "title": "书楼与庭院",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 4033,
+      "frames": 144
+    },
+    {
+      "id": "model",
+      "title": "50米模型试验场",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 4177,
+      "frames": 144
+    },
+    {
+      "id": "cables",
+      "title": "六塔与馈源舱",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 4321,
+      "frames": 144
+    },
+    {
+      "id": "scale",
+      "title": "回望试验场",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 4465,
+      "frames": 144
+    },
+    {
+      "id": "lilac",
+      "title": "丁香公寓",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 4609,
+      "frames": 144
+    },
+    {
+      "id": "food",
+      "title": "丁香餐厅",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 4753,
+      "frames": 144
+    },
+    {
+      "id": "dorms",
+      "title": "西南生活区",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 4897,
+      "frames": 144
+    },
+    {
+      "id": "south",
+      "title": "南操场",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 5041,
+      "frames": 144
+    },
+    {
+      "id": "track",
+      "title": "弯道与看台",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 5185,
+      "frames": 144
+    },
+    {
+      "id": "centre",
+      "title": "大学生活动中心",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 5329,
+      "frames": 144
+    },
+    {
+      "id": "bank",
+      "title": "湖畔红墙",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 5473,
+      "frames": 144
+    },
+    {
+      "id": "westroad",
+      "title": "西侧林荫道",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 5617,
+      "frames": 144
+    },
+    {
+      "id": "west",
+      "title": "西门",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 5761,
+      "frames": 144
+    },
+    {
+      "id": "colonnade",
+      "title": "白廊与立石",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 5905,
+      "frames": 144
+    },
+    {
+      "id": "swim",
+      "title": "露天游泳场",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 6049,
+      "frames": 144
+    },
+    {
+      "id": "water",
+      "title": "分道与看台",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 6193,
+      "frames": 144
+    },
+    {
+      "id": "northtrack",
+      "title": "北操场",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 6337,
+      "frames": 144
+    },
+    {
+      "id": "field",
+      "title": "球场上空",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 6481,
+      "frames": 144
+    },
+    {
+      "id": "haitang",
+      "title": "海棠公寓",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 6625,
+      "frames": 144
+    },
+    {
+      "id": "dining",
+      "title": "海棠餐厅",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 6769,
+      "frames": 144
+    },
+    {
+      "id": "gardens",
+      "title": "西侧林地",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 6913,
+      "frames": 144
+    },
+    {
+      "id": "ablock",
+      "title": "A楼与教学长廊",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 7057,
+      "frames": 144
+    },
+    {
+      "id": "bblock",
+      "title": "B楼架空工作室",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 7201,
+      "frames": 144
+    },
+    {
+      "id": "lake",
+      "title": "人工湖与花廊",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 7345,
+      "frames": 144
+    },
+    {
+      "id": "shore",
+      "title": "沿湖步道",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 7489,
+      "frames": 144
+    },
+    {
+      "id": "pan",
+      "title": "图书馆全貌",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 7633,
+      "frames": 144
+    },
+    {
+      "id": "axis",
+      "title": "回望校园主轴",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 7777,
+      "frames": 144
+    },
+    {
+      "id": "cf",
+      "title": "C楼、D楼与F楼",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 7921,
+      "frames": 144
+    },
+    {
+      "id": "eblock",
+      "title": "E楼与东侧教学区",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 8065,
+      "frames": 144
+    },
+    {
+      "id": "research",
+      "title": "网安大楼",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 8209,
+      "frames": 144
+    },
+    {
+      "id": "sculpture",
+      "title": "北庭与雕塑",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 8353,
+      "frames": 144
+    },
+    {
+      "id": "atrium",
+      "title": "报告厅",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 8497,
+      "frames": 144
+    },
+    {
+      "id": "return",
+      "title": "行政辅楼与校园东南侧",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 8641,
+      "frames": 144
+    },
+    {
+      "id": "gym",
+      "title": "远望谷体育馆",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 8785,
+      "frames": 144
+    },
+    {
+      "id": "annex",
+      "title": "训练馆",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 8929,
+      "frames": 144
+    },
+    {
+      "id": "copper",
+      "title": "主馆金属幕墙",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 9073,
+      "frames": 144
+    },
+    {
+      "id": "entry",
+      "title": "远望谷入口",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 9217,
+      "frames": 144
+    },
+    {
+      "id": "sunset",
+      "title": "长安夕照",
+      "blend": "长安光影-全景漫游.blend",
+      "first": 9361,
+      "frames": 144
+    }
+  ],
+  "music": "光阴-全景漫游.wav"
+}

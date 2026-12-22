@@ -1,0 +1,22 @@
+{
+  "provider": "百度网盘",
+  "folder": "/长安光影 · 南校区全景漫游/校园修订版-20261215-cecf98/",
+  "verified": "2026-12-15T12:44:57+08:00",
+  "comparison": "Baidu desktop download into an empty directory matched every staged byte and both Colab SHA-256 values",
+  "files": [
+    {
+      "name": "长安光影-西电南校区全景漫游-校园修订版.mp4",
+      "bytes": 1694443434,
+      "sha256": "cecf98a2234084c13acaf092d09ca40100e330a37f8a7d8c251e12d181aff2e2",
+      "bytewise_equal": true,
+      "completed_in_client": "12:42:30"
+    },
+    {
+      "name": "长安光影-西电南校区全景漫游-校园修订轻量版.mp4",
+      "bytes": 215067300,
+      "sha256": "c96774013ea68edeab9d9810a5743972402caca1ba3337bad4470d379bc70455",
+      "bytewise_equal": true,
+      "completed_in_client": "12:42:33"
+    }
+  ]
+}

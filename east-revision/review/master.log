@@ -1,0 +1,22 @@
+Replacing 0 750 prime.mp4
+Replacing 4500 4750 part4500.mp4
+Replacing 7250 7750 part7250.mp4
+Replacing 8000 8250 part8000.mp4
+Replacing 8500 8750 part8500.mp4
+Guide matches all source cues, optional master-check.mp4
+Verified 66 chapter names & all AAC data with timing [18564, '1efbcfb0c0547fbc79aa633830741c06929a7451484b1fa688ee662bcc1cecd1']
+Outside replaced ranges, packet timestamps and bytes match for all 7504 frames
+Integrated loudness:
+    I:         -15.7 LUFS
+    Threshold: -25.8 LUFS
+
+  Loudness range:
+    LRA:         6.1 LU
+    Threshold: -35.7 LUFS
+    LRA low:   -19.0 LUFS
+    LRA high:  -12.9 LUFS
+
+  True peak:
+    Peak:       -1.5 dBFS
+OK 9504 frames, 396.00 s, sha256=3a60c06c640c9ccc6116a9d99aeddf1975942f7d991592d675767ee383ace3bf
+MASTER VERIFIED

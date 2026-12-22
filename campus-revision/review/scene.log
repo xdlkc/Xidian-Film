@@ -1,0 +1,8 @@
+Read blend: "/content/campus.blend"
+Read blend: "/content/corrected.blend"
+['基台 · 正面与侧翼', '泰山石 · 竖碑', '右列 · 全心全意为人', '中列 · 民服务', '左列 · 落款', '石阶两侧 · 苏铁与花带', '文化柱 · 南翼', '文化柱 · 北翼']
+['24 · FAST 试验场', '24 · 北门 · 生活区入口', '24 · 大学生活动中心', '24 · 终南游泳馆', '24 · 网安北庭', '24 · 西门']
+Lens and rotation change: [ 0.11135197  0.          0.53407049 15.35000038]
+Peak added angular change per frame (deg) and lens change per frame (mm) [0.0803845  0.         0.31246749 0.20494461]
+All 9504 position keys, sun and 66 chapter markers match. Changes in camera angles and lens confined to the chosen intervals.
+Self-contained corrected scene, no external paths.

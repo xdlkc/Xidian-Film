@@ -1,0 +1,62 @@
+"""Cloud-only camera path and visibility check. Use the final mesh, including its depth."""
+from pathlib import Path as P
+import sys
+sys.path.insert(0,str(next(P('/content').glob('film-*/scripts'))))
+import film
+film.require_colab()
+import bpy as b,numpy as np
+from mathutils import Vector
+from mathutils.bvhtree import BVHTree
+b.ops.wm.open_mainfile(filepath='/content/corrected.blend',load_ui=False,use_scripts=False)
+s=b.context.scene
+dep=b.context.evaluated_depsgraph_get()
+cam=s.camera
+obs=next(c for c in b.data.collections if c.name.startswith('19B')).objects
+bvh={}
+pts=[]
+for ob in obs:
+    ob=ob.evaluated_get(dep)
+    mesh=ob.to_mesh()
+    xyz=[ob.matrix_world@v.co for v in mesh.vertices]
+    if not xyz:raise ValueError(ob.name)
+    bvh[ob.name]=BVHTree.FromPolygons(xyz,[list(f.vertices) for f in mesh.polygons])
+    pts.extend(xyz[::max(1,len(xyz)//75)])
+    ob.to_mesh_clear()
+def curves(o):
+    a=o.animation_data
+    return a.action.layers[0].strips[0].channelbag(a.action_slot).fcurves
+def read(o,p,sz):
+    arr=np.zeros((9504,sz))
+    for fc in curves(o):
+        if fc.data_path!=p:continue
+        v=np.empty(9504*2,dtype=np.float32);fc.keyframe_points.foreach_get('co',v)
+        assert np.max(abs(v[0::2]-np.arange(1,9505)))<.001
+        arr[:,fc.array_index]=v[1::2]
+    return arr
+pos=read(cam,'location',3)
+rot=read(cam,'rotation_euler',3)
+lens=read(cam.data,'lens',1).ravel()
+print('Near clip',cam.data.clip_start)
+from scipy.spatial.transform import Rotation
+ori=Rotation.from_euler('xyz',rot).as_matrix()
+near=np.flatnonzero(np.linalg.norm(pos-np.array([490,-78,5]),axis=1)<60)
+for name,tree in bvh.items():
+    minimum=min((tree.find_nearest(Vector(pos[f]*(1-v)+pos[f+1]*v))[-1],f+1+v) for f in near for v in (0,.25,.5,.75))
+    print('Minimum distance',name,round(minimum[0],3),'m at frame',minimum[1])
+    assert minimum[0]>1.15
+ps=np.asarray(pts)
+def visible(i):
+    q=(ps-pos[i])@ori[i]
+    ok=(q[:,2]<0)&(abs(q[:,0]*lens[i])<=-18*q[:,2])&(abs(q[:,1]*lens[i])<=-7.65*q[:,2])
+    return ps[ok]
+frames=[i for i in range(9504) if len(visible(i))]
+print('In frustum, contiguous ranges',[(int(v[0]+1),int(v[-1]+1)) for v in np.split(frames,np.where(np.diff(frames)>1)[0]+1) if len(v)],flush=True)
+for i in [i for i in frames if i>=750][::24]:
+    points=visible(i)
+    for p in points[::max(1,len(points)//26)]:
+        q=Vector(p)-Vector(pos[i])
+        hit=s.ray_cast(dep,Vector(pos[i]),q.normalized(),distance=q.length+1)
+        if not hit[0] or hit[4].name in bvh:
+            print('Possible direct line of sight',i+1,tuple(p.round(1)),flush=True)
+            break
+print('Visibility check complete')

@@ -1,0 +1,9 @@
+{
+  "frames": 9504,
+  "grid": "24 fps",
+  "method": "mean absolute difference of 8-bit luminance at 224 x 96",
+  "mean": 3.025965497492597,
+  "peak": 5.582589285714286,
+  "peak_frame": 2206,
+  "above_12": []
+}

@@ -1,0 +1,7 @@
+BEFORE AND AFTER [2352, 4176, 4356, 5484, 5904, 8346, 8892]
+MOTION STRIPS 35
+DISTANT [2057, 3153, 3351, 3401, 3541, 3955, 4692, 5038, 6960, 7029, 7100, 7212, 7333, 8121, 8549]
+ALL SEAMS 35
+Mobile {'frames': 9504, 'grid': '24 fps', 'method': 'mean absolute difference of 8-bit luminance at 224 x 96', 'mean': 3.025965497492597, 'peak': 5.582589285714286, 'peak_frame': 2206, 'above_12': []}
+MOBILE OK
+COMPARISONS COMPLETE

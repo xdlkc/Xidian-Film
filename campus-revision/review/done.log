@@ -1,0 +1,8 @@
+Launch ('assemble.py', 'master')
+Launch ('parcel.py', 'master.mp4')
+Launch ('checks.py', 'audit', 'allshots')
+Launch ('assemble.py', 'phone')
+Launch ('parcel.py', 'phone.mp4')
+Launch ('match.py',)
+Launch ('listen.py',)
+ALL CLOUD CHECKS COMPLETE

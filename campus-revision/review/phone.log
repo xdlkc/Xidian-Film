@@ -1,0 +1,16 @@
+Guide matches all source cues, optional phone-check.mp4
+Verified 66 chapter names & all AAC data with timing [18564, '1efbcfb0c0547fbc79aa633830741c06929a7451484b1fa688ee662bcc1cecd1']
+Integrated loudness:
+    I:         -15.7 LUFS
+    Threshold: -25.8 LUFS
+
+  Loudness range:
+    LRA:         6.1 LU
+    Threshold: -35.7 LUFS
+    LRA low:   -19.0 LUFS
+    LRA high:  -12.9 LUFS
+
+  True peak:
+    Peak:       -1.5 dBFS
+OK 9504 frames, 396.00 s, sha256=c96774013ea68edeab9d9810a5743972402caca1ba3337bad4470d379bc70455
+PHONE VERIFIED

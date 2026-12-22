@@ -1,0 +1,101 @@
+{
+  "title": "长安光影  |  西安电子科技大学南校区 · 连续漫游",
+  "fps": 24,
+  "width": 1920,
+  "height": 816,
+  "samples": 8,
+  "shots": [
+    {
+      "id": "esplanade",
+      "title": "主轴 · 初晴",
+      "blend": "长安光影-连续漫游版.blend",
+      "first": 1,
+      "frames": 144
+    },
+    {
+      "id": "ascent",
+      "title": "礼仪广场 · 升旗台",
+      "blend": "长安光影-连续漫游版.blend",
+      "first": 145,
+      "frames": 144
+    },
+    {
+      "id": "dial",
+      "title": "钟楼 · 掠过",
+      "blend": "长安光影-连续漫游版.blend",
+      "first": 289,
+      "frames": 144
+    },
+    {
+      "id": "passage",
+      "title": "钟楼至图书馆",
+      "blend": "长安光影-连续漫游版.blend",
+      "first": 433,
+      "frames": 144
+    },
+    {
+      "id": "east",
+      "title": "图书馆 · 东立面",
+      "blend": "长安光影-连续漫游版.blend",
+      "first": 577,
+      "frames": 144
+    },
+    {
+      "id": "round",
+      "title": "图书馆 · 圆厅",
+      "blend": "长安光影-连续漫游版.blend",
+      "first": 721,
+      "frames": 144
+    },
+    {
+      "id": "lift",
+      "title": "图书馆 · 南侧",
+      "blend": "长安光影-连续漫游版.blend",
+      "first": 865,
+      "frames": 144
+    },
+    {
+      "id": "south",
+      "title": "回望教学区",
+      "blend": "长安光影-连续漫游版.blend",
+      "first": 1009,
+      "frames": 144
+    },
+    {
+      "id": "across",
+      "title": "穿越林梢",
+      "blend": "长安光影-连续漫游版.blend",
+      "first": 1153,
+      "frames": 144
+    },
+    {
+      "id": "approach",
+      "title": "远望谷 · 主馆与训练馆",
+      "blend": "长安光影-连续漫游版.blend",
+      "first": 1297,
+      "frames": 144
+    },
+    {
+      "id": "invengo",
+      "title": "远望谷 · 入口",
+      "blend": "长安光影-连续漫游版.blend",
+      "first": 1441,
+      "frames": 144
+    },
+    {
+      "id": "curve",
+      "title": "远望谷 · 铜色幕墙",
+      "blend": "长安光影-连续漫游版.blend",
+      "first": 1585,
+      "frames": 144
+    },
+    {
+      "id": "dusk",
+      "title": "长安 · 夕照",
+      "blend": "长安光影-连续漫游版.blend",
+      "first": 1729,
+      "frames": 144
+    }
+  ],
+  "music": "光阴-漫游版.wav"
+}

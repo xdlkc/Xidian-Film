@@ -1,0 +1,48 @@
+{
+  "size": 215067300,
+  "width": 1280,
+  "height": 544,
+  "fps": 24,
+  "sha256": "c96774013ea68edeab9d9810a5743972402caca1ba3337bad4470d379bc70455",
+  "original_sha256": "3a60c06c640c9ccc6116a9d99aeddf1975942f7d991592d675767ee383ace3bf",
+  "frames": 9504,
+  "audio_packets": 18564,
+  "timed_aac_sha256": "1efbcfb0c0547fbc79aa633830741c06929a7451484b1fa688ee662bcc1cecd1",
+  "guide_cues": 49,
+  "chapters": 66,
+  "seconds": 396.0,
+  "packet_ranges": [
+    [
+      1750,
+      2500
+    ],
+    [
+      3000,
+      3250
+    ],
+    [
+      3250,
+      3750
+    ],
+    [
+      3750,
+      4750
+    ],
+    [
+      4750,
+      5250
+    ],
+    [
+      5250,
+      6250
+    ],
+    [
+      6750,
+      7500
+    ],
+    [
+      8000,
+      9250
+    ]
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "title": "长安光影  |  西安电子科技大学南校区 · 两分钟漫游",
+  "fps": 24,
+  "width": 1920,
+  "height": 816,
+  "samples": 8,
+  "shots": [
+    {
+      "id": "courts",
+      "title": "竹园与海棠",
+      "blend": "长安光影-两分钟版.blend",
+      "first": 1,
+      "frames": 144
+    },
+    {
+      "id": "shops",
+      "title": "综合楼与林荫道",
+      "blend": "长安光影-两分钟版.blend",
+      "first": 145,
+      "frames": 144
+    },
+    {
+      "id": "square",
+      "title": "礼仪广场",
+      "blend": "长安光影-两分钟版.blend",
+      "first": 289,
+      "frames": 144
+    },
+    {
+      "id": "stairs",
+      "title": "巨构教学区",
+      "blend": "长安光影-两分钟版.blend",
+      "first": 433,
+      "frames": 144
+    },
+    {
+      "id": "chime",
+      "title": "钟楼与连廊",
+      "blend": "长安光影-两分钟版.blend",
+      "first": 577,
+      "frames": 144
+    },
+    {
+      "id": "westwing",
+      "title": "西侧教学楼",
+      "blend": "长安光影-两分钟版.blend",
+      "first": 721,
+      "frames": 144
+    },
+    {
+      "id": "library",
+      "title": "图书馆东翼",
+      "blend": "长安光影-两分钟版.blend",
+      "first": 865,
+      "frames": 144
+    },
+    {
+      "id": "glass",
+      "title": "玻璃圆厅",
+      "blend": "长安光影-两分钟版.blend",
+      "first": 1009,
+      "frames": 144
+    },
+    {
+      "id": "reading",
+      "title": "阅览区与南侧庭院",
+      "blend": "长安光影-两分钟版.blend",
+      "first": 1153,
+      "frames": 144
+    },
+    {
+      "id": "lake",
+      "title": "人工湖与活动中心",
+      "blend": "长安光影-两分钟版.blend",
+      "first": 1297,
+      "frames": 144
+    },
+    {
+      "id": "pan",
+      "title": "俯瞰图书馆",
+      "blend": "长安光影-两分钟版.blend",
+      "first": 1441,
+      "frames": 144
+    },
+    {
+      "id": "axis",
+      "title": "回望校园主轴",
+      "blend": "长安光影-两分钟版.blend",
+      "first": 1585,
+      "frames": 144
+    },
+    {
+      "id": "eastwing",
+      "title": "东侧教学区",
+      "blend": "长安光影-两分钟版.blend",
+      "first": 1729,
+      "frames": 144
+    },
+    {
+      "id": "research",
+      "title": "网安大楼北庭",
+      "blend": "长安光影-两分钟版.blend",
+      "first": 1873,
+      "frames": 144
+    },
+    {
+      "id": "sculpture",
+      "title": "圆厅与雕塑",
+      "blend": "长安光影-两分钟版.blend",
+      "first": 2017,
+      "frames": 144
+    },
+    {
+      "id": "admin",
+      "title": "行政楼与辅楼",
+      "blend": "长安光影-两分钟版.blend",
+      "first": 2161,
+      "frames": 144
+    },
+    {
+      "id": "stadium",
+      "title": "远望谷与训练馆",
+      "blend": "长安光影-两分钟版.blend",
+      "first": 2305,
+      "frames": 144
+    },
+    {
+      "id": "approach",
+      "title": "主馆入口",
+      "blend": "长安光影-两分钟版.blend",
+      "first": 2449,
+      "frames": 144
+    },
+    {
+      "id": "copper",
+      "title": "近看远望谷",
+      "blend": "长安光影-两分钟版.blend",
+      "first": 2593,
+      "frames": 144
+    },
+    {
+      "id": "dusk",
+      "title": "长安夕照",
+      "blend": "长安光影-两分钟版.blend",
+      "first": 2737,
+      "frames": 144
+    }
+  ],
+  "music": "光阴-两分钟版.wav"
+}

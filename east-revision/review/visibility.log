@@ -1,0 +1,16 @@
+Read blend: "/content/corrected.blend"
+Near clip 0.2800000011920929
+Minimum distance 基台 · 正面与侧翼 7.112 m at frame 651.25
+Minimum distance 泰山石 · 竖碑 2.514 m at frame 669
+Minimum distance 右列 · 全心全意为人 3.619 m at frame 668.25
+Minimum distance 中列 · 民服务 3.103 m at frame 668.25
+Minimum distance 左列 · 落款 4.677 m at frame 667
+Minimum distance 石阶两侧 · 苏铁与花带 6.546 m at frame 643.25
+Minimum distance 文化柱 · 南翼 5.18 m at frame 717.75
+Minimum distance 文化柱 · 北翼 7.178 m at frame 717.75
+In frustum, contiguous ranges [(1, 689), (4628, 4663), (5723, 5802), (5870, 6054), (6692, 6779), (7405, 7703), (8016, 8103), (8564, 8741)]
+Static coverage triangles 1263832
+Visible in 426 from a distance. Stone: 361 max height 30.65
+Ranges [(4628, 4661), (7406, 7459), (7461, 7494), (7498, 7509), (7514, 7526), (7531, 7544), (7550, 7563), (7568, 7578), (7585, 7592), (7595, 7703), (8018, 8101), (8604, 8642)]
+Ranges [(4630, 4661), (7406, 7449), (7451, 7458), (7462, 7494), (7499, 7508), (7515, 7524), (7532, 7542), (7551, 7559), (7569, 7578), (7585, 7591), (7595, 7700), (8020, 8100)]
+done
