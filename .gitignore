@@ -1,0 +1,37 @@
+# Local environments, credentials and transfer workspaces
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+work/
+*.blend[0-9]*
+*.blend@
+
+# Rendered movies, comparison player and review audio stay local
+*.mp4
+*.mov
+*.mp3
+/east-revision/wipe.html
+
+# Keep the title plates, camera setup scenes and pinned renderer
+/build/*
+!/build/opening.png
+!/build/opening2x.png
+!/build/close.png
+/long/build/
+/tour/build/*
+!/tour/build/setting.blend
+/panorama/build/*
+!/panorama/build/setting.blend
+!/panorama/build/opening.png
+!/panorama/build/opening2x.png
+!/panorama/build/close.png
+!/panorama/build/toolkit/
+/panorama/build/toolkit/*
+!/panorama/build/toolkit/film.py
+
+# Source image used by panorama/src/model.py
+/panorama/ref/*
+!/panorama/ref/sina9.jpg

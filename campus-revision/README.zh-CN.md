@@ -4,6 +4,14 @@
 
 本版接续[东门修订版](../east-revision/README.zh-CN.md)，保留广场竖碑、碑前台阶和文化柱。片长 6 分 36 秒，共 66 章，每秒 24 帧。主片画幅为 1920 × 816，轻量版为 1280 × 544。配乐沿用《光阴》的 48 kHz 立体声音轨。[可选中文导览](./guide.srt)共 49 条，第 46 条补充终南游泳馆的位置。
 
+## 恢复可编辑场景
+
+本次归档保留了原始建模输入和核验记录，未找到当时的 `corrected.blend`。可直接打开[东门版](../east-revision/east-gate.blend)查看修订前的场景。只重建场景时无需成片。
+
+1. 在 Google Colab 托管环境的 `/content` 下准备 [colab-blender-film](https://github.com/xdlkc/colab-blender-film/tree/cb7afeb5a730a491f0a036fea4f99521d471e57d/skills/colab-blender-film) 的 `film-*/scripts` 目录和下文所列依赖。将本目录的 `src/` 复制为 `/content/src/`。
+2. 将[东门版](../east-revision/east-gate.blend)复制为 `/content/campus.blend`，将[校徽](./refs/logo.png)复制为 `/content/emblem.png`。使用空的输出目录，避免覆盖同名文件。
+3. 在 `/content` 下用装有 Blender Python 4.5.3 的解释器运行 `src/rebuild.py` 生成 `corrected.blend`，再运行 [`src/confirm_scene.py`](./src/confirm_scene.py)。将新生成的 `camera.json` 与[原始机位记录](./review/camera.json)比对。下文的渲染与成片核验结果来自原制作过程。
+
 ## 看片时可以核对的六处变化
 
 | 时间 | 画面 | 参考与还原范围 |

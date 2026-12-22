@@ -2,7 +2,7 @@
 
 English | [简体中文](./README.zh-CN.md)
 
-[Watch the film](./master.mp4) · [Smaller copy](./phone.mp4) · [36-second opening](./preview.mp4) · [Cover](./cover.jpg)
+[Blender scene](./east-gate.blend) · [Cover](./cover.jpg) · [Matched frame](./compare.jpg) · [Chapter overview](./review/journey.jpg)
 
 The low university name stone remains at the front of the East Gate. Beyond it the camera approaches an upright monument on the plaza axis. The red calligraphy reads vertically from right to left, with the signature at the lower left. The original film is preserved separately.
 
@@ -15,7 +15,7 @@ The low university name stone remains at the front of the East Gate. Beyond it t
 | 00:24 | The [close view](./stone.jpg) and [matched frame](./compare.jpg) show the stone silhouette, lettering and signature. The original appears above the revision. |
 | 00:26 to 00:28 | The [frame sequence](./review/overflight.jpg) follows the camera over the stone. |
 
-The [12-second comparison](./compare.mp4) covers seconds 18 to 30. Open the [offline viewer](./wipe.html) in a browser to step through frames and drag the divider. The original is on the left and the revision is on the right. The two full-length copies run 6 minutes 36 seconds at 24 fps. The master is 1920 × 816 and the smaller copy is 1280 × 544. Both retain 66 chapters, the original 48 kHz stereo instrumental score and 49 optional Chinese guide cues. A [separate subtitle file](./guide.srt) is also available.
+Both editions run for 6 minutes 36 seconds at 24 fps. The master is 1920 × 816 and the mobile copy is 1280 × 544. Both retain 66 chapters, the [48 kHz stereo score](../panorama/光阴-全景漫游.wav) and [49 guide cues](./guide.srt). Movies and the offline comparison player are stored separately.
 
 ## References and estimates
 
@@ -26,6 +26,8 @@ The modeled stone rises approximately 6.35 m above the platform, estimated from 
 ## Project and checks
 
 The [self-contained Blender scene](./east-gate.blend) includes the entire flight. Collection `19B` contains separate objects for the stone, three groups of calligraphic outlines, stairs, planting and pillars. Blender frame 577 corresponds to second 24. Titles, score and guide captions are composited separately.
+
+To rebuild the model, stage the [original panorama](../panorama/长安光影-全景漫游.blend) as `/content/east.blend` and the [lettering reference](./refs/scripture.jpg) as `/content/scripture.jpg` for [monument.py](./src/monument.py) in the hosted environment.
 
 The [production scripts](./src/) ran in hosted Google Colab on an NVIDIA L4 with Blender 4.5.3, Cycles OptiX, FFmpeg and PyAV. The scripts expect the original inputs staged under `/content`. The packed scene can be edited independently. The five zero-based, end-exclusive ranges [0, 750), [4500, 4750), [7250, 7750), [8000, 8250) and [8500, 8750) account for 2,000 rendered frames. The other 7,504 compressed frame packets were copied directly from the original master.
 

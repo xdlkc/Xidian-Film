@@ -4,9 +4,9 @@ English | [简体中文](./README.zh-CN.md)
 
 A 6 minute 36 second flight through Xidian University’s south campus. The camera starts outside the east gate, follows the main axis from the north, visits the library and the model test site, turns past the west gate and ends at the gymnasium. The film combines architectural references from several years. Dimensions and landscaping are approximate.
 
-## Watch
+## Open the project
 
-Open the full film in this folder. Its name ends in `南校区全景漫游.mp4`. The smaller movie ending in `轻量版.mp4` has the same timing. Select the optional Chinese track to show 49 labels. The adjacent SRT file works with players that ignore embedded subtitles. The short gate previews contain only the opening.
+Open the [panorama scene](./长安光影-全景漫游.blend) in Blender 4.5. The [route map](./南校区-全景漫游路线.png), [score](./光阴-全景漫游.wav) and [49 guide cues](./建筑导览.srt) are separate files. The Git archive excludes the master, mobile export and opening previews.
 
 | Position | What to look for |
 | --- | --- |

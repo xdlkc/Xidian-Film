@@ -2,11 +2,25 @@
 
 English | [简体中文](./README.zh-CN.md)
 
-Light over Chang'an is a 3D tour of Xidian University’s south campus. Follow one continuous flight or watch the shorter montage of the main buildings.
+Light over Chang'an is a 3D tour of Xidian University’s south campus. Open the [East Gate scene](./east-revision/east-gate.blend) in Blender 4.5 to edit the full 6 minute 36 second flight. Jump to frame 577 for the inscription. Collection `19B` holds the stone, lettering and columns.
+
+![East Gate plaza and monument](./east-revision/plaza.jpg)
+
+## Choose a scene
+
+| Edition | Files and purpose |
+| --- | --- |
+| Campus revision | [Six comparisons](./campus-revision/review/compare.jpg) · [Rebuild notes](./campus-revision/README.md) · [Scene builder](./campus-revision/src/rebuild.py). The standalone `corrected.blend` was unavailable for this archive. Start from the East Gate scene. |
+| East Gate revision | [Packed scene](./east-revision/east-gate.blend) · [Project notes](./east-revision/README.md). All 9,504 frames, the upright monument and both rows of columns. |
+| Original panorama | [Scene](./panorama/长安光影-全景漫游.blend) · [Route](./panorama/南校区-全景漫游路线.png) · [Viewing notes in Chinese](./panorama/沿途看点.md) · [Project notes](./panorama/README.md). The East Gate edition uses the same [score](./panorama/光阴-全景漫游.wav). |
+| Shorter cuts | [120 seconds](./tour/长安光影-两分钟版.blend) · [78 seconds](./long/长安光影-连续漫游版.blend) · [33-second editable copy](./output/长安光影-可编辑.blend). The [original montage](./长安光影.blend) retains the fingerprint of the first render. |
+| Modelling stages | [Two-minute tour](./tour/build/setting.blend) · [Panorama](./panorama/build/setting.blend). These scenes precede the two camera passes. |
+
+The archive contains scenes, production scripts, scores, subtitles and review material. Movie exports, temporary render caches and Python environments are stored separately. The video specifications and commands below document the original production process. Movie checks need the corresponding exports. Run `shasum -a 256 -c SHA256SUMS` at the repository root to verify the project files. The `SHA256SUMS.production` files in the edition folders preserve the original delivery lists, including separately stored movies and the original documentation.
 
 ## 120-second south campus tour
 
-[Full size](./output/长安光影-南校区两分钟版.mp4) · [Mobile](./output/长安光影-两分钟轻量版.mp4) · [Clean edit](./tour/长安光影-两分钟无字幕版.mp4) · [Route map](./tour/南校区-两分钟路线.png) · [Cover](./output/西电南校区-两分钟版封面.jpg)
+[Route map](./tour/南校区-两分钟路线.png) · [Cover](./output/西电南校区-两分钟版封面.jpg)
 
 The camera crosses the Haitang and Zhuyuan residences, follows the central axis past the ceremonial square and clock tower, circles the library and looks back from the lake. It passes the cybersecurity and administration buildings before pulling away from the gymnasium. The 1920 × 816 master and 1280 × 544 mobile copy run at 24 fps. Select the optional Chinese guide in your player or load the [SRT file](./tour/建筑导览.srt) separately. The clean edit keeps the score and chapter marks and omits the titles, guide and final colour grade.
 
@@ -23,7 +37,7 @@ The [Blender scene](./tour/长安光影-两分钟版.blend) uses one camera for 
 
 ## 78-second continuous tour
 
-[Full size](./output/长安光影-连续漫游版.mp4) · [Mobile](./output/长安光影-漫游轻量版.mp4) · [Clean edit](./long/长安光影-漫游无字幕版.mp4) · [Route map](./long/南校区-漫游路线.png) · [Cover](./output/西电南校区-漫游版封面.jpg)
+[Route map](./long/南校区-漫游路线.png) · [Cover](./output/西电南校区-漫游版封面.jpg)
 
 The camera rises over the ceremonial square and passes the clock tower. It circles the library rotunda at about 30 seconds, looks back along the campus axis at 42 seconds and reveals the gymnasium at 55 seconds. It approaches the copper facade and pulls back at sunset. Both the 1920 × 816 main film and the 1280 × 544 mobile copy run at 24 fps.
 
@@ -31,8 +45,7 @@ The [Blender scene](./long/长安光影-连续漫游版.blend) uses one camera f
 
 ## 33-second montage
 
-- [Play the film](./output/长安光影-西安电子科技大学南校区.mp4) in 1920 × 816. It runs 33 seconds at 24 fps with 11 chapters. The main titles are separate layers.
-- The [mobile copy](./output/长安光影-轻量版.mp4) is 1280 × 544. The [clean edit](./output/长安光影-无字幕版.mp4) keeps the original shots and music without overlaid titles.
+- The 33-second master runs at 1920 × 816 and 24 fps with 11 chapters and separate title layers. The mobile copy is 1280 × 544. The clean edit keeps the original shots and music without overlaid titles.
 - The [cover](./output/西电南校区-封面.jpg) uses a separate 3840 × 1632 render of frame 93.
 - Open the [editable scene](./output/长安光影-可编辑.blend) in Blender 4.5. Timeline markers switch between 11 cameras across frames 1 through 792. Sign lettering is geometry. The score, grade and titles were added in post.
 - The [original track](./光阴.wav) is 48 kHz stereo at 80 BPM. The bells, piano, strings, wind and birds were synthesized for this film. No university song or field recordings were used.

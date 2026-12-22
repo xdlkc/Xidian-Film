@@ -1,0 +1,7 @@
+*.blend binary
+*.wav binary
+*.jpg binary
+*.png binary
+*.tsv -text
+*.csv -text
+*.srt -text

@@ -4,6 +4,14 @@ English | [简体中文](./README.zh-CN.md)
 
 This revision keeps the upright inscription stone, steps and columns from the [East Gate edition](../east-revision/README.md). Both the 1920 × 816 master and the 1280 × 544 mobile cut run for 6 minutes 36 seconds at 24 fps. They share 66 chapters and the original 48 kHz stereo score, *Guangyin*. The [optional guide in Chinese](./guide.srt) has 49 cues. Cue 46 adds the position of the Zhongnan swimming centre.
 
+## Recover the editable scene
+
+This archive preserves the modelling inputs and verification records. The original `corrected.blend` was unavailable. Open the [East Gate scene](../east-revision/east-gate.blend) to see the starting point. Rebuilding the scene alone requires no movie files.
+
+1. In hosted Google Colab, prepare the `film-*/scripts` directory under `/content` using [colab-blender-film](https://github.com/xdlkc/colab-blender-film/tree/cb7afeb5a730a491f0a036fea4f99521d471e57d/skills/colab-blender-film) and install the dependencies listed below. Copy this folder’s `src/` to `/content/src/`.
+2. Copy the [East Gate scene](../east-revision/east-gate.blend) to `/content/campus.blend` and the [emblem](./refs/logo.png) to `/content/emblem.png`. Use a fresh workspace to avoid overwriting existing outputs.
+3. From `/content`, run `src/rebuild.py` with the interpreter that has Blender Python 4.5.3 to produce `corrected.blend`. Run [`src/confirm_scene.py`](./src/confirm_scene.py) and compare the new `camera.json` with the [original camera record](./review/camera.json). The rendering and movie checks below describe the original production.
+
 ## Six places to check
 
 | Time | View | Evidence and limits |
