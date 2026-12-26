@@ -1,8 +1,8 @@
 """Read the delivered camera and movie without importing the generator."""
-import json, re, shutil, subprocess, sys, tempfile, wave
+import json, shutil, sys, tempfile
 from pathlib import Path
 import numpy as np
-import imageio_ffmpeg
+from movie_audit import check_score, movie
 root=Path(__file__).resolve().parents[1]
 home=root/'long'
 doc=json.loads((home/'timeline.json').read_text())
@@ -73,41 +73,14 @@ def scene():
    screen=(.5-x*lens[i]/(36*z),.5+y*lens[i]/(36*.425*z))
    assert z<0 and min(screen)>.035 and max(screen)<.965
    print(label,t,'s projected XY fraction from top left:',np.round(screen,3))
- with wave.open(str(home/doc['music'])) as f:
-  assert (f.getframerate(),f.getnchannels(),f.getsampwidth(),f.getnframes())==(48000,2,2,78*48000)
-  a=np.frombuffer(f.readframes(f.getnframes()),dtype='<i2').astype(float).reshape(-1,2)/32768
-  assert np.abs(a).max()<.95
-  print('Score: %d samples/channel at 48 kHz. Peak %.3f. Ending %.7f'%(len(a),np.abs(a).max(),np.abs(a[-1]).max()))
+ check_score(home/doc['music'],count,fps)
  print('Scene, route and soundtrack passed.')
-def movie(path,frames,joins):
- # Decode every movie frame in presentation order, bypassing timing correction.
- args=[imageio_ffmpeg.get_ffmpeg_exe(),'-loglevel','error','-xerror','-i',str(path),'-map','0:v:0','-vf','scale=224:96,format=gray','-fps_mode','passthrough','-f','rawvideo','-']
- raw=subprocess.check_output(args)
- a=np.frombuffer(raw,dtype=np.uint8).reshape(-1,96,224)
- assert len(a)==frames
- step=np.abs(np.diff(a.astype(np.int16),axis=0)).mean(axis=(1,2))
- jumps=np.where(step>30)[0]+1
- frozen=np.where(step==0)[0]+1
- print(path.name,frames,'frames | largest adjacent mean luma differences (8 bit):')
- print([(int(i+1),round(step[i],2)) for i in np.argsort(step)[-6:][::-1]])
- print('Adjacent changes above 30 levels:',jumps.tolist(),'identical pairs:',frozen.tolist())
- if joins:
-  timing=subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(),'-hide_banner','-nostats','-xerror','-i',str(path),
-   '-map','0:v:0','-map','0:a:0','-vf','vfrdet','-af','astats=metadata=0:reset=0:measure_perchannel=none:measure_overall=Number_of_samples',
-   '-f','null','-'],capture_output=True,text=True,check=True).stderr
-  assert f'VFR:0.000000 (0/{frames-1})' in timing
-  nsamples=int(re.search(r'Number of samples: (\d+)',timing)[1])
-  print('Uniform presentation intervals:',frames-1,'| decoded audio samples/channel:',nsamples)
-  assert 0<=nsamples-frames*48000//fps<1024 # Allow one partial AAC packet.
-  print('Adjacent mean changes across all chapter boundaries:',np.round(step[np.asarray(joins)-1],2))
-  assert not len(jumps) and not len(frozen)
- return jumps.tolist()
 def screening():
  old=json.loads((root/'timeline.json').read_text())
- cuts=movie(root/'output'/'长安光影-西安电子科技大学南校区.mp4',792,[])
+ cuts=movie(root/'output'/'长安光影-西安电子科技大学南校区.mp4',792,[],fps)
  assert cuts==[item['first']-1 for item in old['shots'][1:]]
  for p in [home/'长安光影-漫游无字幕版.mp4',root/'output'/'长安光影-连续漫游版.mp4',root/'output'/'长安光影-漫游轻量版.mp4']:
-  movie(p,count,boundaries)
+  movie(p,count,boundaries,fps)
  print('All movie comparisons passed.')
 if __name__=='__main__':
  scene()
